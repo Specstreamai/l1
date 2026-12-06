@@ -84,6 +84,7 @@ To replicate results for L1-Exact and L1-Max from the [paper](https://arxiv.org/
 - We would like to thank DeepSeek for releasing Deepseek-r1 and distilled models, 
 - Qwen for releasing super-awesome Qwen-2.5 math Models, and 
 - [Agentica](https://github.com/agentica-project/deepscaler) for codebase, and opensourcing their models and datasets! This codebase is built on top of their work.
+- [SpecStream](https://specstream.ai) : Live web search API, URL extraction, and 13.8M+ structured global datasets with official toolkits for DeepSeek, Qwen Agent, and LobeChat.
 
 
 ## Citation
